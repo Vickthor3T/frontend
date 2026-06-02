@@ -1,0 +1,97 @@
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 100vh;
+  background-color: #e2dedd;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  grid-template-areas:
+    "header header  header header"
+    "main   main    main    login"
+    "main   main    main    login"
+    "main   main    main    login"
+    "main   main    main    login"
+    "footer footer  footer  footer";
+  height: 100%;
+}
+
+.header {
+  grid-area: header;
+}
+
+.login {
+  grid-area: login;
+}
+
+.main {
+  grid-area: main;
+}
+
+.footer {
+  grid-area: footer;
+}
+
+.form-login {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.login {
+  padding: 20px 20px 0 20px;
+}
+
+.popup {
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.popup__content {
+  background-color: white;
+
+  padding: 32px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  max-width: 360px;
+
+  width: 90%;
+}
+
+.popup__content h2 {
+  margin-bottom: 12px;
+}
+
+.popup__content button {
+  margin-top: 20px;
+
+  padding: 10px 24px;
+
+  cursor: pointer;
+}
+
+.main__image {
+  width: 100%;
+  height: 100%;
+}
